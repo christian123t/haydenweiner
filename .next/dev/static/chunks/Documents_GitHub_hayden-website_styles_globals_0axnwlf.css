@@ -1,0 +1,40 @@
+/* [project]/Documents/GitHub/hayden-website/styles/globals.css [client] (css) */
+.gallery-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.gallery-title {
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  background: linear-gradient(45deg, #fff, #ddd, #fff);
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 4px #0000004d;
+  filter: drop-shadow(0 0 15px #fff9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  margin: 1rem 0;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+}
+
+.dog-subtitle {
+  color: #fffc;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  margin-top: -.5rem;
+  font-size: 1.3rem;
+  font-weight: 300;
+}
+
+.loading-container .subtitle {
+  color: #fffc;
+  letter-spacing: .1em;
+  text-shadow: 1px 1px 2px #00000080;
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+/*# sourceMappingURL=Documents_GitHub_hayden-website_styles_globals_0axnwlf.css.map*/

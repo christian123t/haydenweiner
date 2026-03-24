@@ -1,0 +1,41 @@
+/* Add to the end of your existing globals.css */
+
+/* Gallery Header */
+.gallery-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.gallery-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background: linear-gradient(45deg, #fff, #ddd, #fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 1rem 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  filter: drop-shadow(0 0 15px rgba(255,255,255,0.6));
+}
+
+.dog-subtitle {
+  font-size: 1.3rem;
+  color: rgba(255,255,255,0.8);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-top: -0.5rem;
+}
+
+/* Loading screen update for gallery */
+.loading-container .subtitle {
+  font-size: 1.5rem;
+  color: rgba(255,255,255,0.8);
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  margin-top: 1rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
