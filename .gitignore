@@ -1,1 +1,7 @@
 .vercel
+# Node modules
+node_modules/
+
+# Next.js build
+.next/
+out/
