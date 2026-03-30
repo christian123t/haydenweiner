@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Christian/Documents/GitHub/hayden-website/pages/_app.js"],"sourcesContent":["import '../styles/globals.css';\r\n\r\nfunction MyApp({ Component, pageProps }) {\r\n  return <Component {...pageProps} />;\r\n}\r\n"],"names":["MyApp","Component","pageProps"],"mappings":";;;;;;;;;AAEA,SAASA,MAAM,EAAEC,SAAS,EAAEC,SAAS,EAAE;IACrC,qBAAO,qKAACD;QAAW,GAAGC,SAAS;;;;;;AACjC"}}]
-}
